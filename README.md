@@ -18,6 +18,8 @@ File descriptions:
 
 &nbsp;	good\_rhos.csv - Running log of good rho values calculated each day of measurements. Used to create a running average if desired.
 
+&nbsp;	g250424\_G9\_psicam.raw - example PSICAM raw file from GNATS cruise g250424
+
 &nbsp;	
 
 
